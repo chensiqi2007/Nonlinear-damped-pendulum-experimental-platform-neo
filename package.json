@@ -17,6 +17,8 @@
   "devDependencies": {
     "@types/three": "^0.184.0",
     "@vitejs/plugin-legacy": "^7.2.1",
+    "electron": "^45.3.0",
+    "electron-builder": "^26.18.0",
     "typescript": "^5.8.3",
     "vite": "^7.1.2",
     "vite-plugin-singlefile": "^2.3.3"
